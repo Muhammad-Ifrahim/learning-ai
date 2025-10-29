@@ -1,0 +1,14 @@
+# Web framework for building APIs
+fastapi==0.104.1
+
+# ASGI server to run our app
+uvicorn==0.24.0
+
+# Data validation and settings management
+pydantic==2.5.0
+
+# For loading environment variables
+python-dotenv==1.0.0
+
+# For retrying failed operations (we'll use this later)
+tenacity==8.2.3
